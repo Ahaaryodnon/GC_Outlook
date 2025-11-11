@@ -1,0 +1,118 @@
+:root {
+  --gc-dark-green: #294238;
+  --gc-mid-green: #50b748;
+  --gc-light-green: #b2d235;
+  --gc-grey: #e6ebe3;
+  --gc-orange: #f57821;
+  --gc-off-white: #f7f9f4;
+}
+
+body {
+  font-family: "Cera Pro", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  background-color: var(--gc-off-white);
+  color: var(--gc-dark-green);
+}
+
+.container {
+  margin: auto;
+  text-align: center;
+  max-width: 420px;
+  padding: 2rem 1.5rem 3rem;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 24px 60px rgba(41, 66, 56, 0.15);
+}
+
+#message {
+  color: var(--gc-orange);
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+input {
+  height: 45px;
+  width: 100%;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 10px;
+  text-indent: 12px;
+  font-size: 15px;
+  background: #ffffff;
+  border: 1px solid var(--gc-dark-green);
+  border-radius: 6px;
+  opacity: 1;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+::placeholder {
+  color: rgba(41, 66, 56, 0.6);
+  opacity: 1;
+}
+
+:-ms-input-placeholder {
+  color: rgba(41, 66, 56, 0.6);
+}
+
+::-ms-input-placeholder {
+  color: rgba(41, 66, 56, 0.6);
+}
+
+h2 {
+  color: var(--gc-dark-green);
+  letter-spacing: 0.5px;
+}
+
+#next_button_t1,
+#reset_all_config_btn,
+#feedback_btn {
+  width: 120px;
+  height: 45px;
+  border: none;
+  border-radius: 999px;
+  opacity: 1;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+#next_button_t1 {
+  background: var(--gc-orange);
+  color: #ffffff;
+  box-shadow: 0 12px 30px rgba(245, 120, 33, 0.25);
+}
+
+#reset_all_config_btn {
+  background-color: #ffffff;
+  color: var(--gc-dark-green);
+  border: 1px solid var(--gc-mid-green);
+}
+
+.feedback-container {
+  margin-top: 12px;
+}
+
+#feedback_btn {
+  background: var(--gc-mid-green);
+  color: #ffffff;
+  font-size: 16px;
+}
+
+input[type=text],
+input[type=number],
+input[type=email] {
+  -webkit-transition: all 0.30s ease-in-out;
+  -moz-transition: all 0.30s ease-in-out;
+  -ms-transition: all 0.30s ease-in-out;
+  -o-transition: all 0.30s ease-in-out;
+  outline: none;
+  border: 1px solid var(--gc-dark-green);
+}
+ 
+input[type=text]:focus,
+input[type=number]:focus,
+input[type=email]:focus {
+  box-shadow: 0 0 5px rgba(80, 183, 72, 0.45);
+  border: 1px solid var(--gc-mid-green);
+}
